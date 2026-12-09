@@ -24,3 +24,4 @@ twoaxistracking,Two-axis tracker shading,2021 -- *,https://twoaxistracking.readt
 pvOps,Fusion of text-based data with PV production data,2021 -- *,https://pvops.readthedocs.io,https://github.com/sandialabs/pvOps,Python,BSD 3
 cpvlib,Simulation of concentrator photovoltaic energy systems,2020 -- *,https://cpvlib.readthedocs.io,https://github.com/isi-ies-group/cpvlib,Python,BSD 3
 pvkit-js,General purpose PV modeling (JS/TS; browser/edge),2026 -- *,https://pvkit.netlify.app,https://github.com/semanticist21/pvkit,TypeScript,MIT
+Solar BESS Audit Tools (LoadVerify),"ISO 50006 P10 phantom load & zero-export solar curtailment diagnostics + 8,760h open datasets",2026 -- *,https://mgkr-maximillian.github.io/solar-bess-audit-tools/,https://github.com/mgkr-maximillian/solar-bess-audit-tools,Python,MIT
